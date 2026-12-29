@@ -1,0 +1,74 @@
+{
+    "study_scope": "Descriptive experimental analysis of five ESP32-WROOM-32 development boards.",
+    "board_ids": [
+        "board_01",
+        "board_02",
+        "board_03",
+        "board_04",
+        "board_05"
+    ],
+    "number_of_boards": 5,
+    "observations_per_board": 100,
+    "physical_bit_positions": 2048,
+    "representative_response_method": "Per-position majority response over 100 observations.",
+    "tie_handling": "Exact 50:50 responses are marked as NA and excluded from majority-based comparisons.",
+    "total_tied_board_positions": 14,
+    "tied_positions_by_board": {
+        "board_01": 3,
+        "board_02": 6,
+        "board_03": 1,
+        "board_04": 2,
+        "board_05": 2
+    },
+    "valid_device_count_distribution": {
+        "2": 0,
+        "3": 0,
+        "4": 14,
+        "5": 2034
+    },
+    "per_position_inter_device_shannon_entropy_bits": {
+        "count": 2048,
+        "mean": 0.8265154735504103,
+        "median": 0.9709505944546686,
+        "minimum": 0.0,
+        "maximum": 1.0
+    },
+    "per_position_inter_device_min_entropy_bits": {
+        "count": 2048,
+        "mean": 0.5560618994600156,
+        "median": 0.7369655941662062,
+        "minimum": -0.0,
+        "maximum": 1.0
+    },
+    "temporal_stability_groups": {
+        "stable_across_all_five_boards": {
+            "physical_positions": 552,
+            "inter_device_shannon_entropy_bits": {
+                "count": 552,
+                "mean": 0.8170421433572637,
+                "median": 0.9709505944546686,
+                "minimum": 0.0,
+                "maximum": 0.9709505944546686
+            }
+        },
+        "temporally_variable_in_at_least_one_board": {
+            "physical_positions": 1496,
+            "inter_device_shannon_entropy_bits": {
+                "count": 1496,
+                "mean": 0.8300109804131224,
+                "median": 0.9709505944546686,
+                "minimum": 0.0,
+                "maximum": 1.0
+            }
+        }
+    },
+    "pairwise_normalized_hamming_distance_percent": {
+        "count": 10,
+        "mean": 49.62337179238843,
+        "median": 49.55925520893289,
+        "minimum": 48.11551639745472,
+        "maximum": 51.054438450220694
+    },
+    "pairwise_comparisons": 10,
+    "interpretation_scope": "Results describe only the five experimentally examined boards and do not support population-level inference."
+}
